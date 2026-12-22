@@ -1,0 +1,4 @@
+# 메일 비밀번호와 문의 번호 기록은 공개하지 않는다
+private/config.php
+private/data/*
+!private/data/README.txt

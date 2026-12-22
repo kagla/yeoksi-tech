@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "build": "esbuild scene.src.js --bundle --minify --format=esm --legal-comments=none \"--banner:js=/* three.js, MIT License, Copyright 2010-2026 three.js authors */\" --outfile=../www/scene.js" },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.188.0" }
+}
